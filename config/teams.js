@@ -1,0 +1,86 @@
+// 10 IPL franchises with monogram abbreviations and brand colors (no trademarked logos).
+
+export const TEAMS = [
+  {
+    id: 'CSK',
+    name: 'Chennai Super Kings',
+    shortName: 'CSK',
+    primary: '#FDB913',
+    secondary: '#0B2A6B',
+    textOnPrimary: '#0B132B',
+  },
+  {
+    id: 'MI',
+    name: 'Mumbai Indians',
+    shortName: 'MI',
+    primary: '#004BA0',
+    secondary: '#D1AB3E',
+    textOnPrimary: '#FFFFFF',
+  },
+  {
+    id: 'RCB',
+    name: 'Royal Challengers Bengaluru',
+    shortName: 'RCB',
+    primary: '#D1171B',
+    secondary: '#111111',
+    textOnPrimary: '#FFFFFF',
+  },
+  {
+    id: 'KKR',
+    name: 'Kolkata Knight Riders',
+    shortName: 'KKR',
+    primary: '#3A225D',
+    secondary: '#D4B24A',
+    textOnPrimary: '#FFFFFF',
+  },
+  {
+    id: 'SRH',
+    name: 'Sunrisers Hyderabad',
+    shortName: 'SRH',
+    primary: '#FF822A',
+    secondary: '#111111',
+    textOnPrimary: '#111111',
+  },
+  {
+    id: 'RR',
+    name: 'Rajasthan Royals',
+    shortName: 'RR',
+    primary: '#EA1A85',
+    secondary: '#254AA5',
+    textOnPrimary: '#FFFFFF',
+  },
+  {
+    id: 'DC',
+    name: 'Delhi Capitals',
+    shortName: 'DC',
+    primary: '#17449B',
+    secondary: '#EF1B23',
+    textOnPrimary: '#FFFFFF',
+  },
+  {
+    id: 'GT',
+    name: 'Gujarat Titans',
+    shortName: 'GT',
+    primary: '#1B2133',
+    secondary: '#A0814C',
+    textOnPrimary: '#FFFFFF',
+  },
+  {
+    id: 'LSG',
+    name: 'Lucknow Super Giants',
+    shortName: 'LSG',
+    primary: '#2F9BD6',
+    secondary: '#F2A93B',
+    textOnPrimary: '#071529',
+  },
+  {
+    id: 'PBKS',
+    name: 'Punjab Kings',
+    shortName: 'PBKS',
+    primary: '#D71920',
+    secondary: '#DCDDDF',
+    textOnPrimary: '#FFFFFF',
+  },
+];
+
+export const TEAM_BY_ID = Object.fromEntries(TEAMS.map((t) => [t.id, t]));

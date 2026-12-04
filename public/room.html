@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auction Room — IPL Auction Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body data-page="room">
+    <div class="container">
+      <header class="topbar glass-card no-print">
+        <div class="brand">
+          <a href="/" class="brand-mark" aria-label="Back to home">IPL</a>
+          <div>
+            <div class="brand-title">
+              Room <span id="top-room-code" class="tabular">------</span>
+            </div>
+            <div id="top-set-progress" class="brand-sub">Connecting...</div>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span id="top-remaining" class="chip tabular hidden"></span>
+          <button id="sound-toggle-btn" class="btn btn-sm" type="button" aria-label="Toggle sound">
+            Sound: ON
+          </button>
+          <a id="players-link" href="/players.html" target="_blank" rel="noopener" class="btn btn-sm">
+            Players (500)
+          </a>
+        </div>
+      </header>
+
+      <!-- Join Gate -->
+      <section id="join-gate" class="glass-card panel hidden">
+        <h2 class="panel-title">Join Auction Room <span id="join-room-label" class="tabular"></span></h2>
+        <p style="color: var(--text-muted); margin-top: 0">
+          Enter your name and claim any available franchise, or join as a spectator.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px">
+          <input
+            id="join-name-input"
+            class="input"
+            type="text"
+            maxlength="20"
+            placeholder="Your display name"
+            aria-label="Your display name"
+            style="min-width: 220px; flex: 1; max-width: 320px"
+          />
+          <button id="join-team-btn" class="btn btn-primary" type="button" disabled>
+            Join &amp; Claim Team
+          </button>
+          <button id="join-spectate-btn" class="btn" type="button">
+            Join as Spectator
+          </button>
+        </div>
+        <div id="join-team-grid" class="team-grid"></div>
+      </section>
+
+      <!-- Lobby View -->
+      <section id="view-lobby" class="hidden">
+        <div class="invite-box glass-card">
+          <div>
+            <div style="font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em">
+              Invite Friends
+            </div>
+            <div id="lobby-room-code" class="room-code-big tabular">------</div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+            <button id="copy-invite-btn" class="btn btn-primary" type="button">
+              Copy Invite Link
+            </button>
+            <button id="native-share-btn" class="btn hidden" type="button">
+              Share
+            </button>
+          </div>
+        </div>
+
+        <div class="lobby-grid">
+          <div style="display: grid; gap: 18px">
+            <div class="glass-card panel">
+              <div class="panel-title">
+                <span>Franchises</span>
+                <button id="lobby-spectate-btn" class="btn btn-sm" type="button">
+                  Switch to Spectate
+                </button>
+              </div>
+              <div id="lobby-team-grid" class="team-grid"></div>
+            </div>
+
+            <div class="glass-card panel">
+              <div class="panel-title">
+                <span>Participants (<span id="participant-count">0</span>)</span>
+              </div>
+              <div id="lobby-participants" style="display: grid; gap: 8px"></div>
+            </div>
+          </div>
+
+          <div class="glass-card panel">
+            <div class="panel-title">
+              <span>Auction Rules</span>
+              <span id="host-badge" class="chip hidden">Host Controls</span>
+            </div>
+            <div id="lobby-settings" class="settings-list"></div>
+            <div style="margin-top: 20px; display: grid; gap: 10px">
+              <button id="start-auction-btn" class="btn btn-primary" type="button" style="min-height: 50px">
+                Start Auction
+              </button>
+              <div id="start-hint" style="font-size: 12px; color: var(--text-muted); text-align: center"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live / Paused Auction View -->
+      <section id="view-auction" class="hidden">
+        <div id="paused-banner" class="paused-banner hidden">
+          <span id="paused-banner-text">Auction is paused.</span>
+          <button id="banner-resume-btn" class="btn btn-primary btn-sm hidden" type="button">
+            Resume
+          </button>
+        </div>
+
+        <div id="host-bar" class="host-bar glass-card hidden">
+          <span class="chip">Host</span>
+          <button id="host-pause-btn" class="btn btn-sm" type="button">Pause</button>
+          <button id="host-resume-btn" class="btn btn-sm btn-primary hidden" type="button">Resume</button>
+          <button id="host-skip-btn" class="btn btn-sm" type="button">Skip (Unsold)</button>
+          <button id="host-forcesold-btn" class="btn btn-sm btn-success" type="button">Force Sold</button>
+          <button id="host-undo-btn" class="btn btn-sm btn-danger" type="button">Undo Last Sale</button>
+          <div style="display: flex; align-items: center; gap: 6px; margin-left: 6px">
+            <label for="mid-timer-slider" style="font-size: 12px; color: var(--text-soft)">
+              Next Timer: <strong id="mid-timer-val" class="tabular">15s</strong>
+            </label>
+            <input id="mid-timer-slider" type="range" min="5" max="25" step="1" value="15" />
+          </div>
+          <button id="host-lock-btn" class="btn btn-sm" type="button">Lock Room</button>
+          <button id="host-end-btn" class="btn btn-sm btn-danger" type="button" style="margin-left: auto">
+            End Auction
+          </button>
+        </div>
+
+        <div class="auction-layout">
+          <!-- Left: Teams & Purses -->
+          <aside class="glass-card panel">
+            <div class="panel-title">
+              <span>Franchises</span>
+              <span style="font-size: 12px; color: var(--text-muted)">Tap for squad</span>
+            </div>
+            <div id="auction-teams-list" class="team-list-compact"></div>
+          </aside>
+
+          <!-- Center: Player on Block -->
+          <main id="stage-card" class="glass-card stage-card">
+            <div id="stage-set-chip" class="chip" style="margin-bottom: 6px">Set</div>
+            <div id="stage-player-meta" class="player-meta-row"></div>
+            <h1 id="stage-player-name" class="player-hero-name">Waiting...</h1>
+
+            <div class="bid-box">
+              <div>
+                <div id="bid-label" style="font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em">
+                  Base Price
+                </div>
+                <div id="stage-bid-amount" class="bid-amount-big tabular">₹0 L</div>
+                <div id="stage-leader" style="margin-top: 10px; display: flex; align-items: center; gap: 8px"></div>
+              </div>
+              <div class="timer-wrap">
+                <div style="font-size: 12px; color: var(--text-muted); text-transform: uppercase">Timer</div>
+                <div id="stage-timer-sec" class="timer-seconds tabular">15s</div>
+              </div>
+            </div>
+
+            <div class="timer-bar-track">
+              <div id="stage-timer-bar" class="timer-bar-fill" style="width: 100%"></div>
+            </div>
+
+            <div id="going-text" class="going-text" aria-live="polite"></div>
+
+            <div id="bid-controls">
+              <button id="bid-btn" class="btn btn-primary bid-cta tabular" type="button">
+                Bid
+              </button>
+              <div
+                id="bid-reason"
+                style="min-height: 18px; margin-top: 8px; font-size: 12px; color: var(--text-muted); text-align: center"
+              ></div>
+            </div>
+
+            <div id="spectator-pill" class="chip hidden" style="width: 100%; justify-content: center; padding: 12px">
+              Spectating — claim an open team in the lobby or ask the host
+            </div>
+
+            <!-- SOLD / UNSOLD Overlay -->
+            <div id="reveal-overlay" class="reveal-overlay hidden" aria-live="assertive">
+              <div id="reveal-stamp" class="reveal-stamp">SOLD</div>
+              <div id="reveal-title" style="font-size: 24px; font-weight: 800; margin-bottom: 6px"></div>
+              <div id="reveal-sub" style="font-size: 16px; color: var(--text-soft)"></div>
+            </div>
+          </main>
+
+          <!-- Right: Live Bid Log + Sets -->
+          <aside class="glass-card panel">
+            <div class="tabs">
+              <button id="right-tab-log" class="tab-btn active" type="button">Live Bid Log</button>
+              <button id="right-tab-sets" class="tab-btn" type="button">Sets</button>
+            </div>
+            <div id="bid-log-panel" class="bid-log-list"></div>
+            <div id="sets-panel" class="sets-list hidden"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Results View -->
+      <section id="view-results" class="hidden">
+        <div class="glass-card panel" style="margin-bottom: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+          <div>
+            <h1 style="margin: 0; font-size: 24px">Auction Results</h1>
+            <div style="color: var(--text-muted); font-size: 13px">
+              Deterministic Best XI, department ratings, and head-to-head breakdown
+            </div>
+          </div>
+          <div class="no-print" style="display: flex; flex-wrap: wrap; gap: 10px">
+            <button id="download-results-btn" class="btn" type="button">Download Results (JSON)</button>
+            <button id="print-results-btn" class="btn btn-primary" type="button">Print / Save PDF</button>
+          </div>
+        </div>
+
+        <div class="tabs no-print" id="results-tabs">
+          <button class="tab-btn active" data-res-tab="leaderboard" type="button">Leaderboard</button>
+          <button class="tab-btn" data-res-tab="squads" type="button">Squads</button>
+          <button class="tab-btn" data-res-tab="h2h" type="button">Head-to-Head</button>
+          <button class="tab-btn" data-res-tab="awards" type="button">Awards</button>
+        </div>
+
+        <div id="res-panel-leaderboard"></div>
+        <div id="res-panel-squads" class="hidden"></div>
+        <div id="res-panel-h2h" class="hidden"></div>
+        <div id="res-panel-awards" class="hidden"></div>
+      </section>
+    </div>
+
+    <!-- Squad Modal -->
+    <div id="squad-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="squad-modal-title">
+      <div class="modal-card glass-card">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px">
+          <h3 id="squad-modal-title" style="margin: 0">Squad</h3>
+          <button id="squad-modal-close" class="btn btn-sm" type="button">Close</button>
+        </div>
+        <div id="squad-modal-body"></div>
+      </div>
+    </div>
+
+    <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

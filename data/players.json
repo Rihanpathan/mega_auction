@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "p001",
+    "name": "Suryakumar Yadav",
+    "category": "Batter",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p002",
+    "name": "Virat Kohli",
+    "category": "Batter",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p003",
+    "name": "Yashasvi Jaiswal",
+    "category": "Batter",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p004",
+    "name": "Shubman Gill",
+    "category": "Batter",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p005",
+    "name": "Sai Sudharsan",
+    "category": "Batter",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p006",
+    "name": "Travis Head",
+    "category": "Batter",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Extra pick",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p007",
+    "name": "Ruturaj Gaikwad",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p008",
+    "name": "Dewald Brevis",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "CSK",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p009",
+    "name": "Rohit Sharma",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p010",
+    "name": "Tilak Varma",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p011",
+    "name": "Rajat Patidar",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p012",
+    "name": "Devdutt Padikkal",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p013",
+    "name": "Tim David",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p014",
+    "name": "Rinku Singh",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p015",
+    "name": "Angkrish Raghuvanshi",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p016",
+    "name": "Finn Allen",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "KKR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p017",
+    "name": "Vaibhav Sooryavanshi",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p018",
+    "name": "David Miller",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "DC",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p019",
+    "name": "Aiden Markram",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "LSG",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p020",
+    "name": "Shreyas Iyer",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p021",
+    "name": "Priyansh Arya",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p022",
+    "name": "Shimron Hetmyer",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p023",
+    "name": "Harry Brook",
+    "category": "Batter",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Extra pick",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p024",
+    "name": "Sarfaraz Khan",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p025",
+    "name": "Ayush Mhatre",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p026",
+    "name": "Sherfane Rutherford",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "MI",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p027",
+    "name": "Manish Pandey",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p028",
+    "name": "Rovman Powell",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "KKR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p029",
+    "name": "Sameer Rizvi",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p030",
+    "name": "Ashutosh Sharma",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p031",
+    "name": "Prithvi Shaw",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p032",
+    "name": "Ayush Badoni",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p033",
+    "name": "Abdul Samad",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p034",
+    "name": "Daryl Mitchell",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p035",
+    "name": "Jake Fraser-McGurk",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p036",
+    "name": "Karun Nair",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p037",
+    "name": "Pathum Nissanka",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p038",
+    "name": "Steve Smith",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p039",
+    "name": "Kane Williamson",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p040",
+    "name": "Faf du Plessis",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p041",
+    "name": "Rassie van der Dussen",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p042",
+    "name": "Ajinkya Rahane",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p043",
+    "name": "Mayank Agarwal",
+    "category": "Batter",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p044",
+    "name": "Sarthak Ranjan",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p045",
+    "name": "Aniket Verma",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p046",
+    "name": "R Smaran",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p047",
+    "name": "Aman Rao Perala",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p048",
+    "name": "Shubham Dubey",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p049",
+    "name": "Mukul Choudhary",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p050",
+    "name": "Akshat Raghuwanshi",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p051",
+    "name": "Harnoor Pannu",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p052",
+    "name": "Bevon Jacobs",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p053",
+    "name": "Sineth Jayawardena",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p054",
+    "name": "Himmat Singh",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p055",
+    "name": "Mahipal Lomror",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p056",
+    "name": "Shahrukh Khan",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p057",
+    "name": "Uday Saharan",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p058",
+    "name": "Yash Dhull",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p059",
+    "name": "Abhinav Manohar",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p060",
+    "name": "Atharva Taide",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p061",
+    "name": "Aman Mokhade",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p062",
+    "name": "Anmolpreet Singh",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p063",
+    "name": "Manan Vohra",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p064",
+    "name": "Paul Walter",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p065",
+    "name": "Aarya Desai",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p066",
+    "name": "Danish Malewar",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p067",
+    "name": "Rohan Kunnumal",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p068",
+    "name": "Salman Nizar",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p069",
+    "name": "Matthew de Villiers",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p070",
+    "name": "Nitish Rana",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p071",
+    "name": "Ibrahim Zadran",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Extra pick",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p072",
+    "name": "Charith Asalanka",
+    "category": "Batter",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Extra pick",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p073",
+    "name": "Pukhraj Mann",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p074",
+    "name": "Sahil Parakh",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p075",
+    "name": "Aaryavir Sehwhag",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p076",
+    "name": "Ashwin Hebbar",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p077",
+    "name": "Balasubramaniam Sachin",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p078",
+    "name": "Kodimela Himateja",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p079",
+    "name": "Shikhar Mohan",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p080",
+    "name": "Vihaan Malhotra",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p081",
+    "name": "Ajay Mandal",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p082",
+    "name": "Ankit Kumar",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p083",
+    "name": "Jay Jain",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p084",
+    "name": "Rahul Kumar",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p085",
+    "name": "Adarsh Singh",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p086",
+    "name": "Parth Choudhary",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p087",
+    "name": "Sachin Yadav",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p088",
+    "name": "Yajas Sharma",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p089",
+    "name": "Anirudh Singh",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p090",
+    "name": "Anmol Sharma",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p091",
+    "name": "Musaif Ajaz",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p092",
+    "name": "Rahul Raj Namala",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p093",
+    "name": "Dheeraj Kumar",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p094",
+    "name": "S Sooraj Varma",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p095",
+    "name": "Shubham Khajuria",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p096",
+    "name": "Sumeir Zaveri",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p097",
+    "name": "Yash Bhatia",
+    "category": "Batter",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p098",
+    "name": "Sanju Samson",
+    "category": "WK",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p099",
+    "name": "Phil Salt",
+    "category": "WK",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "RCB",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p100",
+    "name": "Heinrich Klaasen",
+    "category": "WK",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "SRH",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p101",
+    "name": "Jos Buttler",
+    "category": "WK",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "GT",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p102",
+    "name": "Nicholas Pooran",
+    "category": "WK",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "LSG",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p103",
+    "name": "Ryan Rickelton",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p104",
+    "name": "Quinton de Kock",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p105",
+    "name": "Jitesh Sharma",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p106",
+    "name": "Ishan Kishan",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p107",
+    "name": "Dhruv Jurel",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p108",
+    "name": "KL Rahul",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p109",
+    "name": "Rishabh Pant",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p110",
+    "name": "Tristan Stubbs",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "DC",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p111",
+    "name": "Josh Inglis",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "LSG",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p112",
+    "name": "Prabhsimran Singh",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p113",
+    "name": "Devon Conway",
+    "category": "WK",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Extra pick",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p114",
+    "name": "Urvil Patel",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p115",
+    "name": "Jordan Cox",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "RCB",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p116",
+    "name": "Tim Seifert",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "KKR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p117",
+    "name": "Donovan Ferreira",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "RR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p118",
+    "name": "Lhuan-dre Pretorius",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "RR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p119",
+    "name": "Anuj Rawat",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p120",
+    "name": "Kumar Kushagra",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p121",
+    "name": "Tom Banton",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p122",
+    "name": "Vishnu Vinod",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p123",
+    "name": "Kusal Mendis",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p124",
+    "name": "Rahul Tripathi",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p125",
+    "name": "Shai Hope",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p126",
+    "name": "Abishek Porel",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p127",
+    "name": "Jonny Bairstow",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p128",
+    "name": "Rahmanullah Gurbaz",
+    "category": "WK",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p129",
+    "name": "Kartik Sharma",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p130",
+    "name": "Salil Arora",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p131",
+    "name": "Connor Esterhuizen",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p132",
+    "name": "Bipin Saurabh",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p133",
+    "name": "Mohammed Azharuddeen",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p134",
+    "name": "Siddharth Joon",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p135",
+    "name": "Andries Gous",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "USA",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p136",
+    "name": "Aryan Juyal",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p137",
+    "name": "Harvik Desai",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p138",
+    "name": "Robin Minz",
+    "category": "WK",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p139",
+    "name": "Ravi Singh",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p140",
+    "name": "SDNV Prasad",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p141",
+    "name": "Tejasvi Dahiya",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p142",
+    "name": "Yash Dalal",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p143",
+    "name": "Harvansh Pangalia",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p144",
+    "name": "Kunal Chandela",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p145",
+    "name": "Kunal Singh Rathore",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p146",
+    "name": "Ruchit Ahir",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p147",
+    "name": "Abhishek Pathak",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p148",
+    "name": "Aditya Raval",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p149",
+    "name": "Ashish Siwach",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p150",
+    "name": "Atish SR",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p151",
+    "name": "Dinesh Bana",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p152",
+    "name": "Hardik Tamore",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p153",
+    "name": "Rituraj Sharma",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p154",
+    "name": "Tushar Raheja",
+    "category": "WK",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p155",
+    "name": "Jasprit Bumrah",
+    "category": "Pacer",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p156",
+    "name": "Arshdeep Singh",
+    "category": "Pacer",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p157",
+    "name": "Josh Hazlewood",
+    "category": "Pacer",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "RCB",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p158",
+    "name": "Pat Cummins",
+    "category": "Pacer",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "SRH",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p159",
+    "name": "Kagiso Rabada",
+    "category": "Pacer",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "GT",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p160",
+    "name": "Trent Boult",
+    "category": "Pacer",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p161",
+    "name": "Mitchell Starc",
+    "category": "Pacer",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Extra pick",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p162",
+    "name": "Bhuvneshwar Kumar",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p163",
+    "name": "Yash Dayal",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p164",
+    "name": "Jacob Duffy",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p165",
+    "name": "Harshit Rana",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p166",
+    "name": "T Natarajan",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p167",
+    "name": "Nathan Ellis",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "SRH",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p168",
+    "name": "Khaleel Ahmed",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p169",
+    "name": "Jofra Archer",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "RR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p170",
+    "name": "Mohammed Shami",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p171",
+    "name": "Lungi Ngidi",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "DC",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p172",
+    "name": "Mohammed Siraj",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p173",
+    "name": "Prasidh Krishna",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p174",
+    "name": "Harshal Patel",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p175",
+    "name": "Mayank Yadav",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p176",
+    "name": "Marco Jansen",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "PBKS",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p177",
+    "name": "Akash Deep",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p178",
+    "name": "Anrich Nortje",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p179",
+    "name": "Avesh Khan",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p180",
+    "name": "Deepak Chahar",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p181",
+    "name": "Matheesha Pathirana",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p182",
+    "name": "Fazalhaq Farooqi",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p183",
+    "name": "Gerald Coetzee",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p184",
+    "name": "Lockie Ferguson",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Extra pick",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p185",
+    "name": "Naveen-ul-Haq",
+    "category": "Pacer",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Extra pick",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p186",
+    "name": "Mukesh Choudhary",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p187",
+    "name": "Nuwan Thushara",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "RCB",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p188",
+    "name": "Rasikh Salam",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p189",
+    "name": "Vaibhav Arora",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p190",
+    "name": "Kartik Tyagi",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p191",
+    "name": "Eshan Malinga",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "SRH",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p192",
+    "name": "Nandre Burger",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "RR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p193",
+    "name": "Sandeep Sharma",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p194",
+    "name": "Kyle Jamieson",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p195",
+    "name": "Mukesh Kumar",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p196",
+    "name": "Auqib Nabi",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p197",
+    "name": "Gurnoor Brar",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p198",
+    "name": "Mohsin Khan",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p199",
+    "name": "Xavier Bartlett",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p200",
+    "name": "Ben Dwarshuis",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p201",
+    "name": "Vyshak Vijaykumar",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p202",
+    "name": "Yash Thakur",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p203",
+    "name": "Jaydev Unadkat",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p204",
+    "name": "Tushar Deshpande",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p205",
+    "name": "Mahli Beardman",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p206",
+    "name": "Riley Meredith",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p207",
+    "name": "Shivam Mavi",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p208",
+    "name": "Spencer Johnson",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p209",
+    "name": "Umran Malik",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p210",
+    "name": "Adam Milne",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p211",
+    "name": "Umesh Yadav",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p212",
+    "name": "Will O'Rourke",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p213",
+    "name": "Dushmantha Chameera",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p214",
+    "name": "Kwena Maphaka",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p215",
+    "name": "Jayden Seales",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p216",
+    "name": "Gus Atkinson",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p217",
+    "name": "Alzarri Joseph",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p218",
+    "name": "Navdeep Saini",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p219",
+    "name": "Akash Madhwal",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p220",
+    "name": "Mohit Sharma",
+    "category": "Pacer",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p221",
+    "name": "Anshul Kamboj",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p222",
+    "name": "Gurjapneet Singh",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p223",
+    "name": "Ashwani Kumar",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p224",
+    "name": "Abhinandan Singh",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p225",
+    "name": "Praful Hinge",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p226",
+    "name": "Sakib Hussain",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p227",
+    "name": "Krains Fuletra",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p228",
+    "name": "Sushant Mishra",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p229",
+    "name": "Yash Punja",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p230",
+    "name": "Ashok Sharma",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p231",
+    "name": "Prince Yadav",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p232",
+    "name": "Akash Singh",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p233",
+    "name": "Mohammed Izhar",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p234",
+    "name": "Kuldeep Sen",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p235",
+    "name": "Shamar Joseph",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p236",
+    "name": "Sonny Baker",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p237",
+    "name": "Chetan Sakariya",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p238",
+    "name": "Ishant Sharma",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p239",
+    "name": "Simarjeet Singh",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p240",
+    "name": "Blessing Muzarabani",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Zimbabwe",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p241",
+    "name": "Dilshan Madushanka",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p242",
+    "name": "Ottneil Baartman",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p243",
+    "name": "Jakeem Pollard",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p244",
+    "name": "Tom Balkin",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p245",
+    "name": "Billy Stanlake",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p246",
+    "name": "Lizaad Williams",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p247",
+    "name": "Matthew Fisher",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p248",
+    "name": "Blair Tickner",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p249",
+    "name": "Matthew Potts",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p250",
+    "name": "Reece Topley",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p251",
+    "name": "Richard Gleeson",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p252",
+    "name": "Obed McCoy",
+    "category": "Pacer",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Extra pick",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p253",
+    "name": "Abhilash Shetty",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p254",
+    "name": "Money Grewal",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p255",
+    "name": "Naman Tiwari",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p256",
+    "name": "Onkar Tarmale",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p257",
+    "name": "Pratyush Kumar",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p258",
+    "name": "Raj Limbani",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p259",
+    "name": "Satyanarayana Raju",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p260",
+    "name": "Harsh Raj",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p261",
+    "name": "M Nidheesh",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p262",
+    "name": "Rishabh Rajput",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p263",
+    "name": "Safyan Patel",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p264",
+    "name": "Vivek Shelar",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p265",
+    "name": "KM Asif",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p266",
+    "name": "Kuldip Yadav",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p267",
+    "name": "Navpreet Singh",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p268",
+    "name": "Pranav Ragavendra",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p269",
+    "name": "Sahil Bhaskar",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p270",
+    "name": "Sayan Ghosh",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p271",
+    "name": "Anshuman Hooda",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p272",
+    "name": "Arbind Rai",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p273",
+    "name": "Atif Mushtaq",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p274",
+    "name": "Ishant Bhardwaj",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p275",
+    "name": "JJ Basson",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p276",
+    "name": "Rakshan Readdi",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p277",
+    "name": "Vidwath Kaverappa",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p278",
+    "name": "Vijay Kumar",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p279",
+    "name": "Divansh Rawat",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p280",
+    "name": "Ganesh Suthar",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p281",
+    "name": "Jitender Rana",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p282",
+    "name": "Lalit Yadav",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p283",
+    "name": "Manit Jasrotia",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p284",
+    "name": "Parush Mandal",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p285",
+    "name": "Ajay Yadav",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p286",
+    "name": "Gideon Peters",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p287",
+    "name": "Harsh Tanna",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p288",
+    "name": "Irfan Umair",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p289",
+    "name": "Sayed Irfan Aftab",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p290",
+    "name": "Sunil Kumar",
+    "category": "Pacer",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p291",
+    "name": "Varun Chakaravarthy",
+    "category": "Spinner",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p292",
+    "name": "Rashid Khan",
+    "category": "Spinner",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "GT",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p293",
+    "name": "Kuldeep Yadav",
+    "category": "Spinner",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p294",
+    "name": "Yuzvendra Chahal",
+    "category": "Spinner",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p295",
+    "name": "Noor Ahmad",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "CSK",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p296",
+    "name": "Rahul Chahar",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p297",
+    "name": "Suyash Sharma",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p298",
+    "name": "Ravi Bishnoi",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p299",
+    "name": "R Sai Kishore",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p300",
+    "name": "Digvesh Rathi",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p301",
+    "name": "Allah Mohammad Ghazanfar",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p302",
+    "name": "Maheesh Theekshana",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p303",
+    "name": "Mujeeb Ur Rahman",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p304",
+    "name": "Adam Zampa",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Extra pick",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p305",
+    "name": "Adil Rashid",
+    "category": "Spinner",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Extra pick",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p306",
+    "name": "Akeal Hosein",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p307",
+    "name": "Shreyas Gopal",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p308",
+    "name": "Raghu Sharma",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p309",
+    "name": "Vicky Ostwal",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p310",
+    "name": "Prashant Solanki",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p311",
+    "name": "Zeeshan Ansari",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p312",
+    "name": "Vipraj Nigam",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p313",
+    "name": "Manav Suthar",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p314",
+    "name": "Harpreet Brar",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p315",
+    "name": "Arab Gul",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p316",
+    "name": "Mayank Markande",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p317",
+    "name": "Vignesh Puthur",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p318",
+    "name": "Tabraiz Shamsi",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p319",
+    "name": "Karn Sharma",
+    "category": "Spinner",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p320",
+    "name": "Saurabh Dubey",
+    "category": "Spinner",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p321",
+    "name": "Brijesh Sharma",
+    "category": "Spinner",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p322",
+    "name": "M Siddharth",
+    "category": "Spinner",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p323",
+    "name": "Kumar Kartikeya",
+    "category": "Spinner",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p324",
+    "name": "Jhathavedh Subramanyan",
+    "category": "Spinner",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p325",
+    "name": "Mohit Rathee",
+    "category": "Spinner",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p326",
+    "name": "Khairullah Nikmal",
+    "category": "Spinner",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p327",
+    "name": "Badal Rawat",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p328",
+    "name": "Balipaudi Yeswanth",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p329",
+    "name": "Gurdeep Singh Sodhi",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p330",
+    "name": "Kartik Chadha",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p331",
+    "name": "Satvik Deswal",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p332",
+    "name": "Shivam Shukla",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p333",
+    "name": "Amit Kumar",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p334",
+    "name": "Karthik B Nair",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p335",
+    "name": "Rahul Bhutra",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p336",
+    "name": "Rohan Bhutra",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p337",
+    "name": "Vishal Nishad",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p338",
+    "name": "Aniket Rahal",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p339",
+    "name": "Jassinder Singh",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p340",
+    "name": "Jikku Bright",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p341",
+    "name": "Jishan Adil",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p342",
+    "name": "Mayur Patel",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p343",
+    "name": "Ramesh Kumar",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p344",
+    "name": "Tejpreet Singh",
+    "category": "Spinner",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p345",
+    "name": "Cameron Green",
+    "category": "AR",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "KKR",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p346",
+    "name": "Sunil Narine",
+    "category": "AR",
+    "tier": "Elite",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "KKR",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p347",
+    "name": "Abhishek Sharma",
+    "category": "AR",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p348",
+    "name": "Ravindra Jadeja",
+    "category": "AR",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p349",
+    "name": "Axar Patel",
+    "category": "AR",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p350",
+    "name": "Hardik Pandya",
+    "category": "AR",
+    "tier": "Elite",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 200
+  },
+  {
+    "id": "p351",
+    "name": "Shivam Dube",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p352",
+    "name": "Liam Livingstone",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "CSK",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p353",
+    "name": "Naman Dhir",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p354",
+    "name": "Shardul Thakur",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p355",
+    "name": "Mitchell Santner",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p356",
+    "name": "Will Jacks",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "MI",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p357",
+    "name": "Krunal Pandya",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p358",
+    "name": "Romario Shepherd",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p359",
+    "name": "Venkatesh Iyer",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p360",
+    "name": "Ramandeep Singh",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p361",
+    "name": "Nitish Kumar Reddy",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p362",
+    "name": "Riyan Parag",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RR",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p363",
+    "name": "Glenn Phillips",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p364",
+    "name": "Jason Holder",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p365",
+    "name": "Rahul Tewatia",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p366",
+    "name": "Washington Sundar",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p367",
+    "name": "Mitchell Marsh",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "LSG",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p368",
+    "name": "Sam Curran",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "LSG",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p369",
+    "name": "Shashank Singh",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p370",
+    "name": "Marcus Stoinis",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "PBKS",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p371",
+    "name": "Ben Stokes",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p372",
+    "name": "Rachin Ravindra",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p373",
+    "name": "Wanindu Hasaranga",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p374",
+    "name": "Glenn Maxwell",
+    "category": "AR",
+    "tier": "Platinum",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Extra pick",
+    "basePriceLakh": 150
+  },
+  {
+    "id": "p375",
+    "name": "Jamie Overton",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p376",
+    "name": "Jack Edwards",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "CSK",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p377",
+    "name": "Raj Angad Bawa",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "MI",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p378",
+    "name": "Corbin Bosch",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "MI",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p379",
+    "name": "Anukul Roy",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "KKR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p380",
+    "name": "Brydon Carse",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "SRH",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p381",
+    "name": "Harsh Dubey",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p382",
+    "name": "Dasun Shanaka",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "RR",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p383",
+    "name": "Arshad Khan",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p384",
+    "name": "Nishant Sindhu",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p385",
+    "name": "Jayant Yadav",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "GT",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p386",
+    "name": "Shahbaz Ahmed",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p387",
+    "name": "Arjun Tendulkar",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p388",
+    "name": "Cooper Connolly",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p389",
+    "name": "Azmatullah Omarzai",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p390",
+    "name": "Musheer Khan",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p391",
+    "name": "Suryansh Shedge",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "PBKS",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p392",
+    "name": "Deepak Hooda",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p393",
+    "name": "Duan Jansen",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p394",
+    "name": "Nathan Smith",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p395",
+    "name": "Keemo Paul",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p396",
+    "name": "Michael Bracewell",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p397",
+    "name": "Tom Curran",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p398",
+    "name": "Wiaan Mulder",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p399",
+    "name": "Will Sutherland",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p400",
+    "name": "Matthew Forde",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p401",
+    "name": "Mohammad Nabi",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Afghanistan",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p402",
+    "name": "Roston Chase",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p403",
+    "name": "Dunith Wellalage",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p404",
+    "name": "Jordan Thompson",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p405",
+    "name": "Mitchell Owen",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p406",
+    "name": "Jacob Bethell",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p407",
+    "name": "Liam Dawson",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p408",
+    "name": "Moeen Ali",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p409",
+    "name": "Kamindu Mendis",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "Sri Lanka",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p410",
+    "name": "Andre Russell",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p411",
+    "name": "Vijay Shankar",
+    "category": "AR",
+    "tier": "Gold",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Extra pick",
+    "basePriceLakh": 100
+  },
+  {
+    "id": "p412",
+    "name": "Ramakrishna Ghosh",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "CSK",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p413",
+    "name": "Kanishk Chouhan",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "RCB",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p414",
+    "name": "Shivang Kumar",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "SRH",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p415",
+    "name": "Madhav Tiwari",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p416",
+    "name": "Tripurana Vijay",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "DC",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p417",
+    "name": "Arshin Kulkarni",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "LSG",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p418",
+    "name": "Dian Forrester",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p419",
+    "name": "Shamar Springer",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "West Indies",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p420",
+    "name": "Nehal Wadhera",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p421",
+    "name": "Dan Lawrence",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p422",
+    "name": "James Coles",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "England",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p423",
+    "name": "Nikhil Chaudhary",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p424",
+    "name": "Emanjot Singh Chahal",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p425",
+    "name": "Karan Lal",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p426",
+    "name": "Daniel Sams",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p427",
+    "name": "David Wiese",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p428",
+    "name": "Nqobani Mokoena",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p429",
+    "name": "Chris Green",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "Australia",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p430",
+    "name": "Eathan Bosch",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p431",
+    "name": "Jason Smith",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "South Africa",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p432",
+    "name": "Zak Foulkes",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Overseas",
+    "country": "New Zealand",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p433",
+    "name": "Atharva Ankolekar",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p434",
+    "name": "Sairaj Patil",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p435",
+    "name": "Swapnil Singh",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p436",
+    "name": "Hrithik Shokeen",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p437",
+    "name": "Mayank Rawat",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p438",
+    "name": "Praveen Dubey",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p439",
+    "name": "Tanush Kotian",
+    "category": "AR",
+    "tier": "Silver",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 75
+  },
+  {
+    "id": "p440",
+    "name": "Khilan Patel",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p441",
+    "name": "Krish Bhagat",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p442",
+    "name": "M Hemanth Reddy",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p443",
+    "name": "Manvanth Kumar",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p444",
+    "name": "Prashant Veer",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p445",
+    "name": "Sukhdeep Singh Bajwa",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p446",
+    "name": "Vikalp Tiwari",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p447",
+    "name": "Mangesh Yadav",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p448",
+    "name": "Md Kounain Quraishi",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p449",
+    "name": "Nachiket Bhute",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p450",
+    "name": "Samant Jakhar",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p451",
+    "name": "Sanvir Singh",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p452",
+    "name": "Yudhvir Singh",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p453",
+    "name": "Arjun Rajput",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p454",
+    "name": "Ayush Vartak",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p455",
+    "name": "Deepesh Devendran",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p456",
+    "name": "Kartik Yadav",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p457",
+    "name": "Mohit Ulva",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p458",
+    "name": "R S Ambrish",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p459",
+    "name": "Tripuresh Singh",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p460",
+    "name": "Varun Bisht",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p461",
+    "name": "Aman Bhadoria",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p462",
+    "name": "Arjun Azad",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p463",
+    "name": "Aryaman Singh",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p464",
+    "name": "Maxwell Swaminathan",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p465",
+    "name": "Pugazhendi Akash",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p466",
+    "name": "Ritik Tada",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p467",
+    "name": "Sunny Sandhu",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p468",
+    "name": "Yash Kadam",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p469",
+    "name": "Daksh Kamra",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p470",
+    "name": "Dev Lakra",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p471",
+    "name": "Eden Apple Tom",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p472",
+    "name": "Madhav Singh Pathania",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p473",
+    "name": "Aman Khan",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p474",
+    "name": "Atit Sheth",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p475",
+    "name": "Chiragvir Dhindsa",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p476",
+    "name": "Yuvraj Chaudhary",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p477",
+    "name": "Divyansh Joshi",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p478",
+    "name": "Kartik Siddhu",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p479",
+    "name": "R Rajkumar",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p480",
+    "name": "Rajandeep Singh",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p481",
+    "name": "Sammar Gajjar",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p482",
+    "name": "Shubhang Hegde",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p483",
+    "name": "Vanshaj Sharma",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p484",
+    "name": "Yash Dabas",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p485",
+    "name": "Amshi de Silva",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Overseas",
+    "country": "USA",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p486",
+    "name": "Aryan Pandey",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p487",
+    "name": "Ashwanth Valthapa",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p488",
+    "name": "Harsh Tyagi",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p489",
+    "name": "Luckyraj Vaghela",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p490",
+    "name": "Mopada Ravikiran",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p491",
+    "name": "Rohit Kumar",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p492",
+    "name": "Yash Rathod",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p493",
+    "name": "Ankit Dabas",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p494",
+    "name": "Irfan ul-Haq",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p495",
+    "name": "Jitender Pal",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p496",
+    "name": "Jonty Sidhu",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p497",
+    "name": "Pavan Shankar",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p498",
+    "name": "Rohan Rana",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p499",
+    "name": "Siddhant Bansal",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  },
+  {
+    "id": "p500",
+    "name": "Sumit Sharma",
+    "category": "AR",
+    "tier": "Bronze",
+    "origin": "Indian",
+    "country": "India",
+    "team": "Auction pool",
+    "basePriceLakh": 50
+  }
+]

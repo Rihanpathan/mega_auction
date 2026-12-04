@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IPL Auction Room — Multiplayer Auction Simulator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body data-page="home">
+    <div class="container">
+      <header class="topbar glass-card">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">IPL</div>
+          <div>
+            <div class="brand-title">IPL Auction Room</div>
+            <div class="brand-sub">500 players · Real-time multiplayer</div>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <form id="join-code-form" style="display: flex; gap: 8px; align-items: center">
+            <input
+              id="join-code-input"
+              class="input"
+              type="text"
+              maxlength="6"
+              placeholder="Room code"
+              aria-label="Room code"
+              style="width: 130px; text-transform: uppercase; letter-spacing: 0.08em"
+            />
+            <button type="submit" class="btn">Join</button>
+          </form>
+          <a href="/players.html" class="btn">Player Browser</a>
+        </div>
+      </header>
+
+      <section class="hero">
+        <h1>IPL Auction Room</h1>
+        <p>
+          Pick a franchise, create a private auction room, and share the invite link with friends.
+          Bid live across 25 tier-based sets, then compare your squads head-to-head.
+        </p>
+      </section>
+
+      <section class="create-bar glass-card">
+        <div class="create-bar-inputs">
+          <div id="selected-team-pill" class="chip">Select a team below</div>
+          <input
+            id="host-name-input"
+            class="input"
+            type="text"
+            maxlength="20"
+            placeholder="Your display name"
+            aria-label="Your display name"
+            style="min-width: 210px; flex: 1; max-width: 300px"
+          />
+        </div>
+        <button id="create-room-btn" class="btn btn-primary" type="button" disabled>
+          Create Auction Room
+        </button>
+      </section>
+
+      <section aria-label="Choose your franchise">
+        <div id="home-team-grid" class="team-grid"></div>
+      </section>
+    </div>
+
+    <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

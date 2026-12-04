@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Player Browser — IPL Auction Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/app.css" />
+  </head>
+  <body data-page="players">
+    <div class="container">
+      <header class="topbar glass-card">
+        <div class="brand">
+          <a href="/" class="brand-mark" aria-label="Home">IPL</a>
+          <div>
+            <div class="brand-title">Player Browser</div>
+            <div id="browser-subtitle" class="brand-sub">All 500 players</div>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <form id="browser-room-form" style="display: flex; gap: 8px; align-items: center">
+            <input
+              id="browser-room-input"
+              class="input"
+              type="text"
+              maxlength="6"
+              placeholder="Room code (optional)"
+              aria-label="Room code to show sold status"
+              style="width: 170px; text-transform: uppercase"
+            />
+            <button type="submit" class="btn btn-sm">Sync Room</button>
+          </form>
+          <a href="/" class="btn btn-sm">Home</a>
+        </div>
+      </header>
+
+      <section class="glass-card panel" style="margin-bottom: 16px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px">
+          <input id="filter-search" class="input" type="search" placeholder="Search player name..." aria-label="Search player" />
+          <select id="filter-tier" class="select" aria-label="Filter by tier">
+            <option value="">All Tiers</option>
+            <option value="Elite">Elite (2.00 cr)</option>
+            <option value="Platinum">Platinum (1.50 cr)</option>
+            <option value="Gold">Gold (1.00 cr)</option>
+            <option value="Silver">Silver (75 L)</option>
+            <option value="Bronze">Bronze (50 L)</option>
+          </select>
+          <select id="filter-category" class="select" aria-label="Filter by category">
+            <option value="">All Roles</option>
+            <option value="Batter">Batter</option>
+            <option value="WK">Wicketkeeper (WK)</option>
+            <option value="Pacer">Pacer</option>
+            <option value="Spinner">Spinner</option>
+            <option value="AR">All-rounder (AR)</option>
+          </select>
+          <select id="filter-origin" class="select" aria-label="Filter by origin">
+            <option value="">Indian &amp; Overseas</option>
+            <option value="Indian">Indian</option>
+            <option value="Overseas">Overseas</option>
+          </select>
+          <select id="filter-country" class="select" aria-label="Filter by country">
+            <option value="">All Countries</option>
+          </select>
+          <select id="filter-team" class="select" aria-label="Filter by previous team">
+            <option value="">All Previous Teams</option>
+          </select>
+          <select id="filter-sort" class="select" aria-label="Sort players">
+            <option value="tier">Sort: Tier</option>
+            <option value="name">Sort: Name (A–Z)</option>
+            <option value="price">Sort: Base Price</option>
+          </select>
+        </div>
+        <div id="browser-count" style="margin-top: 12px; font-size: 13px; color: var(--text-muted)">
+          Loading players...
+        </div>
+      </section>
+
+      <section class="glass-card panel" style="overflow-x: auto">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Tier</th>
+              <th>Role</th>
+              <th>Origin</th>
+              <th>Prev Team</th>
+              <th>Base</th>
+              <th>Auction Status</th>
+            </tr>
+          </thead>
+          <tbody id="players-tbody"></tbody>
+        </table>
+      </section>
+    </div>
+
+    <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
